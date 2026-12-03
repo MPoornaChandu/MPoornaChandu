@@ -12,7 +12,7 @@ I enjoy building modern web applications, AI chatbots, automation tools, and Saa
 - 🌱 Learning: Full-stack development, Gen AI, APIs, and system design basics
 - 💡 Interested in: AI SaaS, automation, hackathons, and startup-style products
 - 🎯 Goal: Become a strong Gen AI / Full Stack Developer
-- 📫 Connect with me on LinkedIn: [Poorna Chandu](https://www.linkedin.com/in/poorna-chandu-938119379/)
+- 📫 Connect with me on LinkedIn: [Poorna Chandu](https://www.linkedin.com/in/moida-poorna-chandu/)
 
 ---
 
@@ -97,7 +97,7 @@ Fixture and points-table manager for a box cricket venue: teams, fixtures, resul
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/poorna-chandu-938119379/" target="_blank">
+  <a href="https://www.linkedin.com/in/moida-poorna-chandu/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Poorna%20Chandu-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://github.com/MPoornaChandu" target="_blank">
