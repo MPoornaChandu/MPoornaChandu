@@ -39,6 +39,7 @@ Supervisor, researcher and synthesis agents plan a topic, search the web in para
 Educational market analysis dashboard for Indian stocks with a FastAPI backend, technical indicators (SMA, EMA, RSI, MACD), multi-provider AI analysis (Gemini, Ollama, rule-based fallback), risk summaries and Playwright smoke tests.
 
 **Tech:** Python, FastAPI, pandas, yfinance, Next.js, TypeScript  
+**Live Demo:** https://trademind-ai-delta.vercel.app/  
 **GitHub:** https://github.com/MPoornaChandu/trademind-ai
 
 ---
